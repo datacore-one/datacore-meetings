@@ -19,7 +19,7 @@ from contextlib import redirect_stdout
 from datetime import date
 from pathlib import Path
 
-LIB = Path(__file__).resolve().parents[1]
+LIB = Path(__file__).resolve().parents[1] / "lib"
 sys.path.insert(0, str(LIB))
 
 import post_standup  # noqa: E402
