@@ -44,7 +44,7 @@ import sys
 from datetime import date, datetime
 from pathlib import Path
 
-DATA_ROOT = Path(__file__).resolve().parent.parent.parent
+DATA_ROOT = next((p for p in Path(__file__).resolve().parents if (p / ".datacore" / "lib").is_dir()), Path(__file__).resolve().parent.parent.parent)
 CONFIG = DATA_ROOT / ".datacore" / "config" / "standup.local.yaml"
 
 
